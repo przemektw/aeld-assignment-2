@@ -25,3 +25,5 @@ numOfLines=$(grep -r -F -h -- "$string" "$dir" | wc -l)
 numOfFiles=$(find "$dir" -type f | wc -l)
 
 echo "The number of files are $numOfFiles and the number of matching lines are $numOfLines"
+
+
